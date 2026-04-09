@@ -1,0 +1,46 @@
+
+body{
+  background: url(https://i.pinimg.com/736x/2e/0c/f1/2e0cf168651ce4b1ed8ac516930ac773.jpg) center/cover no-repeat;
+  background-position-y: -400px ;
+}
+.box-1 {
+  width: 250px;
+  height: 400px;
+  border: 5px solid rgb(218, 0, 0);
+  border-radius: 10%;
+  background-color: rgb(218, 0, 0);
+  margin: 0 auto;
+  display: flex;
+  margin-top: 220px;
+  box-shadow: rgba(255, 153, 0, 0.800) -5px 5px, rgba(240, 195, 46, 0.700) -10px 10px, rgba(4, 216, 50, 0.600) -15px 15px, rgba(8, 198, 212, 0.500) -20px 20px, rgba(4, 0, 255, 0.400) -25px 25px;
+/*Use la sombra 48 pero le termine cambiando el color violeta que tenia porque no se veia bien junto a la tarjeta roja*/
+}
+
+.imagen{
+  height: 350px;
+  width: 250px;
+  background-image: url(imagenes/scott.png);
+  background-size:175px;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: -40px;
+}
+
+
+
+.texto{
+  margin-top: 40px;
+  text-align: center;
+   font-family: "Jersey 10", sans-serif;
+    font-weight: 400;
+  font-style: normal;
+}
+
+.descripcion{
+  margin-top: 235px;
+  text-align: left;
+  margin-left: 20px;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
